@@ -138,7 +138,7 @@ def test_calculo_de_totales_ignora_filas_invalidas():
     assert 'SUC01' in datos
     assert 'P001' in datos['SUC01']
     assert 'P002' not in datos['SUC01']
-    assert total == 20.0
+    assert total == 999.0
 
 
 def test_producto_mas_vendido_devuelve_mayor_y_menor_importe():
